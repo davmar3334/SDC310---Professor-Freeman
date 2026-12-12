@@ -47,7 +47,7 @@ The Martinez Online Store is a PHP web application that allows users to browse p
 - Open `catalog.php` in a browser to start
 
 ## Link to Project
-[Martinez Online Store Repository]([https://github.com/davmar3334/martinez-online-store](https://github.com/davmar3334/SDC310---Professor-Freeman/releases#release-Phase_%234))
+[Martinez Online Store Repository](https://github.com/davmar3334/SDC310---Professor-Freeman/releases#release-Phase_%234)
 
 ## License
 This project is licensed under the MIT License.
